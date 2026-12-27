@@ -80,6 +80,7 @@ static struct {
 } g_status_codes[] {
     QHTTP_STATUS_MAP(PATCH_STATUS_CODES)
 };
+#undef QHTTP_STATUS_MAP
 #undef PATCH_STATUS_CODES
 
 ///////////////////////////////////////////////////////////////////////////////
